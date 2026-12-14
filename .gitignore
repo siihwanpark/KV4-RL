@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.so
+
+# Environments and local secrets
+.venv/
+.env
+.env.*
+
+# Third-party toolchains and source trees built by scripts/setup_env.sh
+third_party/
+
+# Training outputs and logs
+outputs/
+wandb/
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

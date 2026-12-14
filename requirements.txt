@@ -1,0 +1,18 @@
+# scripts/setup_env.sh installs these into .venv and adds what pip cannot provide: the CUDA 12.8
+# toolkit, DeepGEMM built from source, and the CUTLASS and vLLM source trees.
+torch==2.10.0
+transformers==4.57.6
+datasets==4.6.0
+triton==3.6.0
+flashinfer-python==0.6.6
+vllm==0.18.0
+# PyPI has only the sdist, whose build needs torch; the release's prebuilt torch 2.10 wheel installs as is.
+flash-attn @ https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.1/flash_attn-2.8.1+cu12torch2.10cxx11abiTRUE-cp312-cp312-linux_x86_64.whl
+# PyPI's flash-attn-3 is an empty, yanked release; PyTorch's index serves the CUDA 12 build for torch>=2.9.
+flash-attn-3 @ https://download.pytorch.org/whl/cu128/flash_attn_3-3.0.0-cp39-abi3-manylinux_2_28_x86_64.whl#sha256=10a730d5e1a1c23afd930ce419ee425cd1925a16b7eac789dfe98c3ca39bc009
+math-verify==0.9.0
+cuda-python==12.9.4
+safetensors==0.7.0
+numpy==2.2.6
+wandb==0.30.0
+scipy==1.18.1

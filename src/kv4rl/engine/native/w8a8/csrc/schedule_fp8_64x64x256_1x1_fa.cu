@@ -1,0 +1,4 @@
+#include "w8a8_gemm.cuh"
+#include "schedules.cuh"
+
+W8A8_DEFINE_SCHEDULE(fp8, 64, 64, 256, 1, 1, fa, true)
